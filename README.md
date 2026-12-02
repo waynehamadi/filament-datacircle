@@ -62,7 +62,7 @@ use Datacircle\Filament\Widgets\BestPlans;
 
 ->widgets([
     BestPlans::make(['api' => 'company-enrichment', 'limit' => 3]),
-    BestPlans::make(['api' => 'email-validation']),
+    BestPlans::make(['api' => 'email-verification']),
 ])
 ```
 

@@ -1,0 +1,66 @@
+{
+  "name": "datacircle/filament",
+  "description": "Find the best GTM APIs. A Filament plugin for Laravel admin panels: a dashboard widget and pages that show each API's best plans and search every plan, from Datacircle's public API. You need no API key.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://datacircle.dev",
+  "keywords": [
+    "filament",
+    "filament-plugin",
+    "laravel",
+    "api",
+    "gtm",
+    "api-pricing",
+    "datacircle"
+  ],
+  "authors": [
+    {
+      "name": "Wayne Hamadi",
+      "email": "wayne@datacircle.dev",
+      "homepage": "https://datacircle.dev"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/waynehamadi/filament-datacircle/issues",
+    "source": "https://github.com/waynehamadi/filament-datacircle",
+    "docs": "https://datacircle.dev/api"
+  },
+  "require": {
+    "php": "^8.2",
+    "datacircle/laravel": "^0.1",
+    "filament/filament": "^4.0|^5.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^9.0|^10.0|^11.0",
+    "pestphp/pest": "^3.0|^4.0",
+    "pestphp/pest-plugin-livewire": "^3.0|^4.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Datacircle\\Filament\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Datacircle\\Filament\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Datacircle\\Filament\\DatacircleFilamentServiceProvider"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "pest"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    },
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
